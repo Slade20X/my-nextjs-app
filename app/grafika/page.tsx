@@ -14,6 +14,11 @@ const projects = [
     href: "",
   },
     {
+    title: "Grafika 3",
+    image: "/graf3.jpg",
+    href: "",
+  },
+    {
     title: "I wiele więcej...",
     image: "/soon.png",
     href: "",
