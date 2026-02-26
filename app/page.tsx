@@ -4,6 +4,8 @@ import Particles from "./components/particles";
 
 const navigation = [
   { name: "Projekty", href: "/projects" },
+  { name: "Grafiki", href: "/grafika" },
+  { name: "Montaż", href: "/films" },
   { name: "Kontakt", href: "/contact" },
 ];
 
